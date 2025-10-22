@@ -47,3 +47,10 @@ repos:
         files: ^src/backend/base/langflow/initial_setup/starter_projects/.*\.json$
         pass_filenames: false
         args: [--security-check]
+      - id: markdownlint
+        name: markdownlint (strict)
+        entry: bash -c 'npx markdownlint-cli2 "$@"'
+        language: system
+        files: \.md$
+        types: [text]
+        verbose: true

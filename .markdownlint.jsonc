@@ -1,0 +1,39 @@
+{
+  // Strict Markdown style rules for Langflow
+  // Reference: https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md
+  "default": true,
+  "MD003": { "style": "atx" },              // Heading style (# H1)
+  "MD004": { "style": "dash" },             // Consistent list marker '-'
+  "MD007": { "indent": 2 },                  // List indentation = 2 spaces
+  "MD009": { "br_spaces": 0 },               // No hard line breaks with trailing spaces
+  "MD010": true,                              // No tabs
+  "MD012": true,                              // No multiple consecutive blank lines
+  "MD013": { "line_length": 120, "code_blocks": false, "tables": false }, // Max line length 120 (ignore code/tables)
+  "MD018": true,                              // No space before heading
+  "MD019": true,                              // Single space after # in heading
+  "MD020": true,                              // No missing space after #
+  "MD022": true,                              // Headings surrounded by blank lines
+  "MD023": true,                              // Heading must start first line
+  "MD024": true,                              // Disallow duplicate headings at same level
+  "MD025": { "level": 1, "front_matter_title": "" }, // Only one H1 per file
+  "MD026": { "punctuation": ".,;:!" },      // No trailing punctuation in headings
+  "MD027": true,                              // Ordered list item prefix
+  "MD028": true,                              // Blank line between block and list
+  "MD029": { "style": "ordered" },         // Ordered list numbering style
+  "MD030": { "ul_single": 1, "ol_single": 1, "ul_multi": 1, "ol_multi": 1 }, // Exactly one space after list markers
+  "MD031": true,                              // Fenced code blocks should be surrounded by blank lines
+  "MD032": true,                              // Lists surrounded by blank lines
+  "MD033": false,                             // Allow inline HTML (docs may need it)
+  "MD034": true,                              // No bare URLs (force []())
+  "MD035": { "style": "---" },             // Horizontal rule style
+  "MD036": true,                              // Emphasis used sparingly at start of line
+  "MD037": true,                              // No space inside emphasis markers
+  "MD038": true,                              // No space inside code span
+  "MD039": true,                              // No space inside link text
+  "MD040": true,                              // Fenced code block language required
+  "MD041": true,                              // First line should be a heading
+  "MD042": true,                              // No empty links
+  "MD043": true,                              // Required heading structure (H1 then progression)
+  "MD046": { "style": "fenced" },          // Fenced code blocks
+  "MD047": true                               // Files should end with a single newline
+}
